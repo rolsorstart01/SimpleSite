@@ -42,3 +42,5 @@ html,body{height:100%;margin:0;font-family:Inter,Arial,Helvetica,sans-serif;colo
 }
 
 .form-status{color:var(--accent);font-size:0.95rem;margin-top:0.5rem}
+
+.draft-banner{background:#fef3c7;color:#92400e;border:1px solid #f59e0b;border-radius:8px;padding:10px 14px;font-weight:600}
